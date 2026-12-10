@@ -57,7 +57,7 @@ retried requests, money that has to reconcile to the rupee.
 | **Relay**: crash-safe runtime for AI agents | [relay-project-murex.vercel.app](https://relay-project-murex.vercel.app/) (start a run, then press *Kill the worker*) | [repo](https://github.com/codedchaitanya/Relay-Project) |
 | **Roy's Code**: online judge | [royscode-chaitanya.vercel.app](https://relay-project-murex.vercel.app/) (sign up to submit) · [demo video](https://drive.google.com/drive/folders/1wSndazeoIzb_UPJDNI1fZTUCWGoY-n-S) | [repo](https://github.com/codedchaitanya/AlgoDev) |
 | **Eco-Track**: ESG analytics dashboard | [ecotrack-chaitanya.vercel.app](https://ecotrack-chaitanya.vercel.app/) | [repo](https://github.com/codedchaitanya/Eco-Track) |
-| **YouEducation**: AI learning platform | [https://you-education-phi.vercel.app/](https://you-education-phi.vercel.app/) (team deployment; sign in with GitHub or Google) | [repo](https://github.com/codedchaitanya/YouEducation) |
+| **YouEducation**: AI learning platform | [you-education-phi.vercel.app/](https://you-education-phi.vercel.app/) (team deployment; sign in with GitHub or Google) | [repo](https://github.com/codedchaitanya/YouEducation) |
 | **Taskly**: Flutter to-do app | [web demo](https://codedchaitanya.github.io/Flutter_Project/) · [Android APK](https://github.com/codedchaitanya/Flutter_Project/releases/latest) | [repo](https://github.com/codedchaitanya/Flutter_Project) |
 | **On-Call Incident Management** | [demo video](https://drive.google.com/file/d/1wERBxuXZ4gGOui4p5a-5uHGY21JoKDdm/view?usp=drivesdk) | [repo](https://github.com/codedchaitanya/On-Call-Incident-Management-System) |
 
